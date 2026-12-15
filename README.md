@@ -1,6 +1,11 @@
 # Funcion-zeta-Reimann
 Que es la funcion zeta Reimann
 
+  ζ(s)= _(n=1) ^∞  (1/n^s )    ℜ(s)>1
+Producto Euler (sobre primos)
+  ζ(s)= Π_(p primo)  (1/(1−p^(−s) ))
+
+  
 
 import Mathlib
 
